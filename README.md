@@ -298,5 +298,4 @@ vsim -c axi_top_tb +UVM_TESTNAME=axi_test_full_cov -do "run -all; coverage repor
 ## Author
 
 **Sourav**
-DV Engineer — PRSsemicon Technologies, Bengaluru
-B.E. Electronics & Communication — A.J. Institute of Engineering and Technology, Mangalore (2025)
+DV Engineer
